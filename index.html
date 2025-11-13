@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        color: white;
+      }
+
+      .video {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        min-width: 100%;
+        min-height: 100%;
+        width: auto;
+        z-index: -1;
+        height: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <video autoplay muted loop class="video">
+      <source src="./Video/video.mp4" />
+    </video>
+    <script>
+      const ball = prompt("Ballaringizni kiriting ");
+
+      if (ball >= 0 && ball < 80) {
+        alert("O‘qishga kira olmadingiz ");
+      } else if (ball >= 80 && ball < 100) {
+        alert("Siz super-kontrakt asosida o‘qishga tavsiya qilindingiz ");
+        const pul = prompt("Qancha pulingiz bor");
+        if (pul >= 3000) {
+          alert("Siz super-kontrakt asosida o‘qishga qabul qilindingiz ");
+        } else {
+          alert(" Mablag‘ingiz yetarli emas ");
+        }
+      } else if (ball >= 100 && ball < 130) {
+        alert("Siz kontrakt asosida o‘qishga tavsiya qilindingiz ");
+        const pul = prompt("Qancha pulingiz bor?");
+        if (pul >= 2000) {
+          alert("Siz kontrakt asosida o‘qishga qabul qilindingiz ");
+        } else {
+          alert("Mablag‘ingiz yetarli emas ");
+        }
+      } else if (ball >= 130 && ball <= 180) {
+        alert("Siz grant asosida o‘qishga qabul qilindingiz ");
+      } else {
+        alert("Noto‘g‘ri qiymat kiritildi ");
+      }
+
+      const Addition1 = Number(prompt("Birinchi sonni kiriting:"));
+      const Addition2 = Number(prompt("Ikkinchi sonni kiriting:"));
+
+      const Addition = (a, b) => {
+        const result = a + b;
+        alert(`a va b sonlarning yig‘indisi: ${result}`);
+      };
+
+      Addition(Addition1, Addition2);
+
+      const Subtraction1 = prompt("Birinchi sonni kiriting:");
+      const Subtraction2 = prompt("Ikkinchi sonni kiriting:");
+
+      const Subtraction = (a, b) => {
+        const result = a - b;
+        alert(`a va b sonlarning ayirmasi: ${result}`);
+      };
+
+      Subtraction(Subtraction1, Subtraction2);
+
+      const Division1 = prompt("Birinchi sonni kiriting:");
+      const Division2 = prompt("Ikkinchi sonni kiriting:");
+
+      const Division = (a, b) => {
+        if (b === 0) {
+          alert("0 ga bo‘lish mumkin emas!");
+        } else {
+          const result = a / b;
+          alert(`a va b sonlarning bo‘linmasi: ${result}`);
+        }
+      };
+
+      Division(Division1, Division2);
+
+      const  Multiplication1 = prompt("Birinchi sonni kiriting:");
+      const  Multiplication2 = prompt("Ikkinchi sonni kiriting:");
+
+      const  Multiplication = (a, b) => {
+        const result = a * b;
+        alert(`a va b sonlarning ko‘paytmasi: ${result}`);
+      };
+
+       Multiplication( Multiplication1,  Multiplication2);
+
+      const a = prompt("1 katetni kiriting:");
+      const b = prompt("2 katetni kiriting:");
+      const c = prompt("Gipotenuzani kiriting:");
+
+      const pifagor = (katet1, katet2, gipotenuza) => {
+        if (katet1 ** 2 + katet2 ** 2 === gipotenuza ** 2) {
+          alert(" Bu Pifagor teoremasiga to‘g‘ri keladi");
+        } else {
+          alert(" Bu Pifagor teoremasiga to‘g‘ri kelmaydi");
+        }
+      };
+
+      pifagor(a, b, c);
+    </script>
+
+    <noscript> Java Script is disabled. </noscript>
+  </body>
+</html>
